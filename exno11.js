@@ -8,11 +8,14 @@ Write a program to calculate factorial of a number using reduce and using for lo
 
 
 
+let n = prompt("enter a number")
+let arr = [];
+for (let i = 1; i <= n; i++) {
+    arr.push(i);
 
- let arr2;
- arr2 = [1, 2, 3, 4,5,6]
- red = (a, b) => {
-  return a * b
 }
-  console.log(arr2.reduce(red))
+let factorial = arr.reduce((a, b) => a * b);
+console.log(`The factorial of  ${n} is ${factorial}`);
+
+
 
