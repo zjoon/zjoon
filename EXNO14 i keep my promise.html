@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .terminal {
+            color: green;
+            font-family: monospace;
+            height: 300px;
+            width: 500px;
+            font-size: 16px;
+            padding: 10px;
+            overflow-y: auto;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="terminal">
+    </div>
+    <script>
+
+
+        function wait() {
+            time = 1 + 6 * Math.random();
+            return new Promise(resolve => setTimeout(resolve, time * 1000));
+
+
+        }
+
+
+
+
+        async function showNextLine(
+        ) {
+
+
+            let lines = [
+                "    Initializing Hacking",
+                "    Reading your Files",
+                "    Password files Detected",
+                "Sending all passwords and personal files to server  ",
+                " Cleaning up",
+            ];
+            const ter = document.querySelector(".terminal");
+            for (const item of lines) {
+
+                await wait();
+
+                let p = document.createElement("p");
+
+                p.textContent = item;
+                ter.appendChild(p);
+
+
+
+                const dots = document.createElement("span");
+                dots.textContent = "";
+                p.appendChild(dots);
+
+                let dotCount = 0;
+                const dotInterval = setInterval(() => {
+                    dots.textContent += "";
+                    dotCount++;
+                    if (dotCount > 3) {
+                        dots.textContent = "";
+                        dotCount = 0;
+                    } else {
+                        dots.textContent += ".";
+                    }
+
+                }, 300);
+            }
+        };
+
+
+
+
+
+
+        showNextLine();
