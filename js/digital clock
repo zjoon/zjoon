@@ -1,0 +1,53 @@
+
+
+### ✅ Step 3: JavaScript — Function Banao
+Function ka naam rakho: `updateClock`
+
+**Ye function kya karega?**
+
+1. **Current time lo** → `new Date()`
+2. **Ghanta lo** → `.getHours()`
+3. **Minute lo** → `.getMinutes()`
+4. **Second lo** → `.getSeconds()`
+5. **String banao** → `hours:minutes:seconds`
+6. **Box ke andar daalo** → `.innerHTML`
+
+**Kyun:** Time nikalne aur dikhane ke liye.
+
+---
+
+### ✅ Step 4: Function Ko Call Karo
+Page load hote hi time dikhne ke liye **function call** karo.
+
+**Kyun:** Pehli baar time screen par aaye.
+
+---
+
+### ✅ Step 5: setInterval Lagao
+`setInterval(updateClock, 1000)`
+
+- `1000` = 1 second
+- Matlab: har 1 second mein `updateClock` function chale
+
+**Kyun:** Time update hota rahe.
+
+---
+
+### ✅ Step 6: Test Karo
+- Page refresh karo
+- Dekho time show ho raha hai?
+- 1 second baad badal raha hai?
+
+---
+
+## 🧠 **Yaad Rakhna:**
+
+| Tool | Kaam |
+|------|------|
+| `new Date()` | Current time laana |
+| `.getHours()` | Ghanta nikaalna |
+| `.getMinutes()` | Minute nikaalna |
+| `.getSeconds()` | Second nikaalna |
+| `.innerHTML` | Box mein data daalna |
+| `setInterval` | Har second mein update karna |
+

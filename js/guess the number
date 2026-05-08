@@ -1,0 +1,38 @@
+START
+    ↓
+Random number generate karo (1-100)
+Store karo variable mein
+Guesses = 0
+    ↓
+LOOP: Jab tak guess sahi na ho
+    ↓
+User se input lo → guess variable mein store karo
+Guesses = guesses + 1
+    ↓
+Compare karo guess aur original number
+    ↓
+If guess > original → "Greater" bolo → LOOP mein wapas jao
+If guess < original → "Lesser" bolo → LOOP mein wapas jao
+If guess = original → "Correct" bolo → LOOP se bahar aao
+    ↓
+Score = 100 - guesses
+Score dikhao
+    ↓
+END
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

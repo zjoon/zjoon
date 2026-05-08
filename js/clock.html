@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a Digital Clock</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 30px;
+        padding: 40px;
+        box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        width: 100%;
+        max-width: 550px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #fff;
+        margin-bottom: 30px;
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .clock {
+        font-size: 60px;
+        font-family: 'Courier New', monospace;
+        text-align: center;
+        background: #000;
+        color: #0ff;
+        padding: 20px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+        letter-spacing: 5px;
+        font-weight: bold;
+    }
+
+    .input-group {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+
+    .input-group input,
+    .input-group select {
+        flex: 1;
+        padding: 12px;
+        font-size: 16px;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.9);
+        transition: all 0.3s;
+    }
+
+    .input-group input:focus,
+    .input-group select:focus {
+        outline: none;
+        border-color: #0ff;
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+    }
+
+    .button-group {
+        display: flex;
+        gap: 15px;
+    }
+
+    button {
+        flex: 1;
+        padding: 14px;
+        font-size: 18px;
+        font-weight: bold;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .set-btn {
+        background: linear-gradient(135deg, #0ff, #0a0);
+        color: #000;
+    }
+
+    .clear-btn {
+        background: linear-gradient(135deg, #f00, #800);
+        color: #fff;
+    }
+
+    button:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 255, 255, 0.3);
+    }
+
+    button:active {
+        transform: translateY(0);
+    }
+
+    #status {
+        text-align: center;
+        color: #0ff;
+        font-size: 16px;
+        margin-top: 20px;
+        padding: 10px;
+        background: rgba(0, 0, 0, 0.5);
+        border-radius: 8px;
+    }
+
+    @media (max-width: 550px) {
+        .container {
+            padding: 25px;
+        }
+
+        .clock {
+            font-size: 40px;
+        }
+
+        .input-group {
+            gap: 10px;
+        }
+
+        .button-group {
+            flex-direction: column;
+            gap: 10px;
+        }
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h2>⏰ Digital Alarm Clock</h2>
+        <div class="clock"></div>
+
+        <div class="input-group">
+            <input type="number" id="hour" placeholder="Hour (1-12)" min="1" max="12">
+            <input type="number" id="minute" placeholder="Minute (0-59)" min="0" max="59">
+            <input type="number" id="second" placeholder="Second (0-59)" min="0" max="59">
+            <select id="ampm">
+                <option value="AM">AM</option>
+                <option value="PM">PM</option>
+            </select>
+        </div>
+
+        <div class="button-group">
+            <button class="set-btn" id="setAlarmBtn">Set Alarm</button>
+            <button class="clear-btn" id="clearAlarmBtn">Clear Alarm</button>
+        </div>
+        <p id="status"></p>
+    </div>
+</body>
+<script src="clock.js"></script>
+
+</html>

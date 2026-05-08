@@ -1,0 +1,21 @@
+Pehle confirm se puche game start karna hai ya nahi
+
+Agar nahi → game khatam
+
+Variables banao: userScore = 0, computerScore = 0
+
+For loop 5 baar chalega
+
+Loop ke andar:
+
+User se input lo (prompt)
+
+Computer ka random choice generate karo
+
+Compare karo (if-else use karo)
+
+Alert mein result dikhao
+
+Score update karo
+
+Loop ke baad final score alert mein dikhao
