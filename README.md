@@ -2,7 +2,7 @@
 
 💻 Frontend Developer passionate about building clean and responsive web applications.
 
-🌱 Currently learning React, DSA, Java, and Backend Development.
+🌱 Currently learning React, and Backend Development.
 
 🚀 Building projects, solving problems, and improving my skills every day.
 
@@ -30,7 +30,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ---
 
